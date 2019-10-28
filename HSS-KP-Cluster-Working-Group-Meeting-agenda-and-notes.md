@@ -2,7 +2,7 @@ Date: 10/24/2019
 
 Agenda:
 1.	(re)introductions?
-> Imran serving as Travis' back-up as co-lead alongside Yaa. Imran focusing only on the KP part. 
+> Imran and Yaa serving as co-leads until January 6, 2020. Imran focusing only on the KP part, Yaa on all other Health Systems Strengthening components. 
 
 2.	Status check-in on HSS Dossier Q4 updates 
 > HSS Dossier Updates:
