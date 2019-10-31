@@ -1,3 +1,19 @@
+Date: 10/31/2019 
+
+Agenda:
+1. HSS Dossier 
+1. Status for KP additions
+1. EMR_SITE discussion at DevCon
+1. Update on HRH Expenditure chapter
+1. AOB
+
+
+
+
+***
+
+
+
 Date: 10/24/2019 
 
 Agenda:
