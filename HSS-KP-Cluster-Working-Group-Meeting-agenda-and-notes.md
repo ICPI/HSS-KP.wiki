@@ -2,11 +2,24 @@ Date: 11/07/2019
 
 Agenda:
 1. HSS Dossier 
+LaChandra working on data usage doc and user acceptance testing
 1. Status for KP additions
+All good to go and QC-ed
+The QC-ing visuals
+KP visuals need to be QC-ed
+Documentation no one has asked to help with the documentation
 1. Update on HRH Expenditure chapter
+Taken out of the dossier
 1. Site name scrambling of KP sites
+Get language 
 1. KP estimates work follow-up
+Ask from Roma and the Denominators team. Avi had something similar with UNAIDS, who accepted a lot of study designs. CDC only accepts a subset of the studies as CDC is more stringent. More exclusion criteria narrowed down to only 33 studies. Mala sent out slides to denominators. Handed off to Denominators for feedback. Lots of countries haven't done studies. Decision left to denominators group. 
 1. AOB
+KP disaggregates will now be required for some indicators. DAQ looking into data entry screens and data elements. Mala would like to be included in those meetings.
+Mala out of the Nov 20 to Dec 3. Will update the KP Excel tools.  
+
+
+
 
 
 ***
