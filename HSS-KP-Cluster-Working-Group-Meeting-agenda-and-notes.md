@@ -1,3 +1,15 @@
+Date: 11/07/2019 
+
+Agenda:
+1. HSS Dossier 
+1. Status for KP additions
+1. Update on HRH Expenditure chapter
+1. Site name scrambling of KP sites
+1. KP estimates work follow-up
+1. AOB
+
+
+***
 Date: 10/31/2019 
 
 Agenda:
