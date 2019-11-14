@@ -1,3 +1,12 @@
+Date: 11/14/2019 
+
+Agenda:
+1. SID dashboard updating and data
+1. KP estimates work follow-up from denominators meeting
+1. AOB
+
+***
+
 Date: 11/07/2019 
 
 Agenda:
